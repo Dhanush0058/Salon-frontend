@@ -142,7 +142,7 @@ export default function Contact() {
             <iframe
               title="Decorous by Poorna — Vivekananda Nagar Colony, Kukatpally Map"
               src={CONTACT_INFO.mapsEmbedUrl}
-              className="w-full h-full min-h-[380px] border-0 grayscale invert-[90%] contrast-[92%]"
+              className="w-full h-full min-h-[380px] border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen
