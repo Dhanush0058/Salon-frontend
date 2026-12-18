@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-[88vh] flex items-center justify-center overflow-hidden bg-[#0E0E0E]"
+      className="relative min-h-[calc(100svh-5rem)] flex items-center justify-center overflow-hidden bg-[#0E0E0E]"
     >
       {/* Full-bleed background image */}
       <img
@@ -20,15 +20,15 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-b from-[#0E0E0E]/85 via-[#0E0E0E]/65 to-[#0E0E0E]" />
 
       {/* Content */}
-      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 text-center">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#2E2E2E] bg-[#141414]/80 backdrop-blur-sm mb-8">
-          <span className="w-1.5 h-1.5 rounded-full bg-white" />
-          <span className="text-xs sm:text-sm font-medium tracking-[0.16em] uppercase text-[#B3B3B3]">
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-28 lg:py-32 text-center">
+        <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full border border-[#2E2E2E] bg-[#141414]/80 backdrop-blur-sm mb-6 sm:mb-8">
+          <span className="w-1.5 h-1.5 rounded-full bg-white shrink-0" />
+          <span className="text-[11px] sm:text-sm font-medium tracking-[0.12em] sm:tracking-[0.16em] uppercase text-[#B3B3B3]">
             Premium Unisex Family Salon in Kukatpally
           </span>
         </div>
 
-        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.08] max-w-4xl mx-auto">
+        <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.1] sm:leading-[1.08] max-w-4xl mx-auto">
           Luxury Grooming &amp; Beauty for the Entire Family
         </h1>
 

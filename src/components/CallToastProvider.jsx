@@ -34,7 +34,7 @@ export function CallToastProvider({ children }) {
       <div
         role="status"
         aria-live="polite"
-        className={`fixed bottom-5 right-5 z-50 transition-all duration-300 ${
+        className={`fixed bottom-4 left-4 right-4 sm:left-auto sm:right-5 sm:bottom-5 z-50 transition-all duration-300 ${
           copied
             ? 'opacity-100 translate-y-0 pointer-events-auto'
             : 'opacity-0 translate-y-3 pointer-events-none'

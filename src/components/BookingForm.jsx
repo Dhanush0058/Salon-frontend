@@ -272,7 +272,7 @@ export default function BookingForm({ selectedService }) {
                     name="service"
                     value={formData.service}
                     onChange={handleChange}
-                    className="w-full px-4 py-3.5 rounded-xl bg-[#141414] border border-[#2E2E2E] text-white text-sm focus:outline-none focus:border-white transition-colors"
+                    className="w-full min-w-0 px-4 py-3.5 rounded-xl bg-[#141414] border border-[#2E2E2E] text-white text-sm focus:outline-none focus:border-white transition-colors"
                   >
                     {SERVICES.map((service) => (
                       <option key={service.id} value={service.title}>
@@ -302,7 +302,7 @@ export default function BookingForm({ selectedService }) {
                       required
                       value={formData.date}
                       onChange={handleChange}
-                      className={`w-full pl-11 pr-4 py-3.5 rounded-xl bg-[#141414] border ${
+                      className={`w-full min-w-0 pl-11 pr-4 py-3.5 rounded-xl bg-[#141414] border ${
                         errors.date ? 'border-white' : 'border-[#2E2E2E]'
                       } text-white text-sm focus:outline-none focus:border-white transition-colors`}
                     />

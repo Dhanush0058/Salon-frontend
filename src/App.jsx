@@ -16,7 +16,7 @@ export default function App() {
 
   return (
     <CallToastProvider>
-      <div className="min-h-screen bg-[#0E0E0E] text-white">
+      <div className="min-h-screen bg-[#0E0E0E] text-white overflow-x-hidden">
         <Navbar />
         <main>
           <Hero />

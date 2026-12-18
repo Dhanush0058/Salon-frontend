@@ -27,21 +27,21 @@ export default function Navbar() {
           {/* Circular Logo & Brand */}
           <a
             href="#home"
-            className="flex items-center gap-3 group focus:outline-none"
+            className="flex items-center gap-2.5 sm:gap-3 group focus:outline-none min-w-0"
             aria-label="Decorous by Poorna Home"
           >
-            <div className="w-12 h-12 rounded-full overflow-hidden border border-[#2E2E2E] bg-[#141414] shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full overflow-hidden border border-[#2E2E2E] bg-[#141414] shrink-0 transition-transform duration-300 group-hover:scale-105">
               <img
                 src="/logo.png"
                 alt="Decorous by Poorna Logo"
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="flex flex-col">
-              <span className="text-base sm:text-lg font-bold tracking-tight text-white leading-none">
+            <div className="flex flex-col min-w-0">
+              <span className="text-sm sm:text-lg font-bold tracking-tight text-white leading-none truncate">
                 DECOROUS
               </span>
-              <span className="text-[11px] uppercase tracking-[0.22em] text-[#B3B3B3] mt-1">
+              <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.18em] sm:tracking-[0.22em] text-[#B3B3B3] mt-1">
                 by Poorna
               </span>
             </div>
@@ -61,13 +61,13 @@ export default function Navbar() {
           </nav>
 
           {/* Desktop CTA + Mobile Toggle */}
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <a
               href={CONTACT_INFO.phoneHref}
               onClick={handleCallClick}
-              className="inline-flex items-center gap-2 bg-white text-[#0E0E0E] hover:bg-[#E5E5E5] active:scale-[0.98] px-4 sm:px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-200 shadow-sm"
+              className="inline-flex items-center gap-1.5 sm:gap-2 bg-white text-[#0E0E0E] hover:bg-[#E5E5E5] active:scale-[0.98] px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 shadow-sm"
             >
-              <Phone className="w-4 h-4" />
+              <Phone className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
               <span>Call Now</span>
             </a>
 

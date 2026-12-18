@@ -23,7 +23,7 @@ export default function Gallery() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[240px]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[200px] sm:auto-rows-[240px]">
           {GALLERY_ITEMS.map((item) => (
             <button
               key={item.id}
@@ -75,17 +75,17 @@ export default function Gallery() {
               alt={selectedImage.title}
               className="w-full max-h-[78vh] object-contain bg-[#0E0E0E]"
             />
-            <div className="p-5 border-t border-[#2E2E2E] flex items-center justify-between">
+            <div className="p-4 sm:p-5 border-t border-[#2E2E2E] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
                 <p className="text-xs uppercase tracking-[0.16em] text-[#B3B3B3]">
                   {selectedImage.category}
                 </p>
-                <h3 className="text-lg font-semibold text-white">{selectedImage.title}</h3>
+                <h3 className="text-base sm:text-lg font-semibold text-white">{selectedImage.title}</h3>
               </div>
               <a
                 href="#booking"
                 onClick={() => setSelectedImage(null)}
-                className="px-5 py-2 rounded-full bg-white text-[#0E0E0E] text-xs font-semibold uppercase tracking-wider hover:bg-[#E5E5E5] transition-colors"
+                className="w-full sm:w-auto text-center px-5 py-2.5 rounded-full bg-white text-[#0E0E0E] text-xs font-semibold uppercase tracking-wider hover:bg-[#E5E5E5] transition-colors"
               >
                 Book Now
               </a>

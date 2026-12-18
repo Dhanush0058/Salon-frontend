@@ -85,7 +85,7 @@ export default function Testimonials() {
                 return (
                   <article
                     key={review.name}
-                    className={`w-full shrink-0 p-8 sm:p-12 flex flex-col justify-between transition-opacity duration-700 ${
+                    className={`w-full shrink-0 p-6 sm:p-10 md:p-12 flex flex-col justify-between transition-opacity duration-700 ${
                       isActive ? 'opacity-100' : 'opacity-40'
                     }`}
                   >
@@ -104,7 +104,7 @@ export default function Testimonials() {
                       <Quote className="w-7 h-7 text-[#404040]" />
                     </div>
 
-                    <p className="text-lg sm:text-xl text-white/95 leading-relaxed font-normal min-h-[96px] flex items-center">
+                    <p className="text-base sm:text-xl text-white/95 leading-relaxed font-normal min-h-[110px] sm:min-h-[96px] flex items-center">
                       &ldquo;{review.quote}&rdquo;
                     </p>
 

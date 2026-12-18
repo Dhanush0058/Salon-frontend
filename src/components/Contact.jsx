@@ -95,18 +95,18 @@ export default function Contact() {
                 <a
                   href={CONTACT_INFO.phoneHref}
                   onClick={handleCallClick}
-                  className="inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-white text-[#0E0E0E] hover:bg-[#E5E5E5] text-sm font-semibold transition-colors"
+                  className="inline-flex items-center justify-center gap-1.5 sm:gap-2 py-3.5 px-3 sm:px-4 rounded-full bg-white text-[#0E0E0E] hover:bg-[#E5E5E5] text-xs sm:text-sm font-semibold transition-colors"
                 >
-                  <Phone className="w-4 h-4" />
+                  <Phone className="w-4 h-4 shrink-0" />
                   <span>Call Now</span>
                 </a>
                 <a
                   href={CONTACT_INFO.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-full border border-[#2E2E2E] bg-[#222222] text-white hover:border-white/40 text-sm font-medium transition-colors"
+                  className="inline-flex items-center justify-center gap-1.5 sm:gap-2 py-3.5 px-3 sm:px-4 rounded-full border border-[#2E2E2E] bg-[#222222] text-white hover:border-white/40 text-xs sm:text-sm font-medium transition-colors"
                 >
-                  <MessageCircle className="w-4 h-4" />
+                  <MessageCircle className="w-4 h-4 shrink-0" />
                   <span>WhatsApp</span>
                 </a>
               </div>
@@ -142,11 +142,11 @@ export default function Contact() {
           </div>
 
           {/* Embedded Google Map */}
-          <div className="lg:col-span-7 rounded-3xl overflow-hidden border border-[#2E2E2E] bg-[#1C1C1C] min-h-[380px] lg:min-h-full relative">
+          <div className="lg:col-span-7 rounded-3xl overflow-hidden border border-[#2E2E2E] bg-[#1C1C1C] min-h-[300px] sm:min-h-[380px] lg:min-h-full relative">
             <iframe
               title="Decorous by Poorna — Vivekananda Nagar Colony, Kukatpally Map"
               src={CONTACT_INFO.mapsEmbedUrl}
-              className="w-full h-full min-h-[380px] border-0"
+              className="w-full h-full min-h-[300px] sm:min-h-[380px] border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen
