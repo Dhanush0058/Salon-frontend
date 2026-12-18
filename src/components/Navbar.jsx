@@ -1,8 +1,10 @@
 import { useState, useEffect } from 'react';
 import { Phone, Menu, X } from 'lucide-react';
 import { CONTACT_INFO, NAV_LINKS } from '../data/salonData';
+import { useCallHandler } from './CallToastProvider';
 
 export default function Navbar() {
+  const handleCallClick = useCallHandler();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -62,6 +64,7 @@ export default function Navbar() {
           <div className="flex items-center gap-3">
             <a
               href={CONTACT_INFO.phoneHref}
+              onClick={handleCallClick}
               className="inline-flex items-center gap-2 bg-white text-[#0E0E0E] hover:bg-[#E5E5E5] active:scale-[0.98] px-4 sm:px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-200 shadow-sm"
             >
               <Phone className="w-4 h-4" />

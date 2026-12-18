@@ -1,7 +1,9 @@
 import { Calendar, Phone, MessageCircle } from 'lucide-react';
 import { CONTACT_INFO } from '../data/salonData';
+import { useCallHandler } from './CallToastProvider';
 
 export default function Hero() {
+  const handleCallClick = useCallHandler();
   return (
     <section
       id="home"
@@ -47,6 +49,7 @@ export default function Hero() {
 
           <a
             href={CONTACT_INFO.phoneHref}
+            onClick={handleCallClick}
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 border border-[#2E2E2E] bg-[#1C1C1C]/90 hover:bg-[#222222] hover:border-white/40 text-white px-7 py-4 rounded-full text-sm sm:text-base font-medium transition-all duration-200"
           >
             <Phone className="w-4 h-4" />

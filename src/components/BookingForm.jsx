@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { CheckCircle2, Calendar, Clock, AlertCircle, MessageCircle } from 'lucide-react';
 import { SERVICES, TIME_SLOTS, CONTACT_INFO } from '../data/salonData';
+import { useCallHandler } from './CallToastProvider';
 
 function buildWhatsAppBookingUrl(data) {
   const lines = [
@@ -18,6 +19,7 @@ function buildWhatsAppBookingUrl(data) {
 }
 
 export default function BookingForm({ selectedService }) {
+  const handleCallClick = useCallHandler();
   const today = new Date().toISOString().split('T')[0];
 
   const [formData, setFormData] = useState({
@@ -162,6 +164,7 @@ export default function BookingForm({ selectedService }) {
                 </button>
                 <a
                   href={CONTACT_INFO.phoneHref}
+                  onClick={handleCallClick}
                   className="px-7 py-3 rounded-full border border-[#2E2E2E] bg-[#141414] text-white text-sm font-medium hover:border-white/40 transition-colors"
                 >
                   Call {CONTACT_INFO.phone}

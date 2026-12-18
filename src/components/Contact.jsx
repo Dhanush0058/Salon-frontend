@@ -1,8 +1,10 @@
 import { Phone, Mail, MapPin, Clock, MessageCircle, ExternalLink } from 'lucide-react';
 import { CONTACT_INFO } from '../data/salonData';
 import { InstagramIcon, FacebookIcon } from './SocialIcons';
+import { useCallHandler } from './CallToastProvider';
 
 export default function Contact() {
+  const handleCallClick = useCallHandler();
   return (
     <section id="contact" className="py-24 sm:py-28 bg-[#141414] border-t border-[#2E2E2E]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -30,6 +32,7 @@ export default function Contact() {
                   <p className="text-xs uppercase tracking-[0.16em] text-[#B3B3B3]">Phone</p>
                   <a
                     href={CONTACT_INFO.phoneHref}
+                    onClick={handleCallClick}
                     className="mt-1 block text-lg font-semibold text-white hover:text-[#B3B3B3] transition-colors"
                   >
                     {CONTACT_INFO.phone}
@@ -91,6 +94,7 @@ export default function Contact() {
               <div className="grid grid-cols-2 gap-3">
                 <a
                   href={CONTACT_INFO.phoneHref}
+                  onClick={handleCallClick}
                   className="inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-white text-[#0E0E0E] hover:bg-[#E5E5E5] text-sm font-semibold transition-colors"
                 >
                   <Phone className="w-4 h-4" />

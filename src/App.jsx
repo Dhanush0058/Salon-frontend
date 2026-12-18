@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { CallToastProvider } from './components/CallToastProvider';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -14,19 +15,21 @@ export default function App() {
   const [selectedService, setSelectedService] = useState('');
 
   return (
-    <div className="min-h-screen bg-[#0E0E0E] text-white">
-      <Navbar />
-      <main>
-        <Hero />
-        <About />
-        <Services onSelectService={setSelectedService} />
-        <WhyChoose />
-        <Gallery />
-        <Testimonials />
-        <BookingForm selectedService={selectedService} />
-        <Contact />
-      </main>
-      <Footer />
-    </div>
+    <CallToastProvider>
+      <div className="min-h-screen bg-[#0E0E0E] text-white">
+        <Navbar />
+        <main>
+          <Hero />
+          <About />
+          <Services onSelectService={setSelectedService} />
+          <WhyChoose />
+          <Gallery />
+          <Testimonials />
+          <BookingForm selectedService={selectedService} />
+          <Contact />
+        </main>
+        <Footer />
+      </div>
+    </CallToastProvider>
   );
 }

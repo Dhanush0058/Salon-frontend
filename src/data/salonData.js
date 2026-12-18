@@ -2,7 +2,7 @@ export const CONTACT_INFO = {
   brandName: 'Decorous by Poorna',
   tagline: 'Unisex Family Salon • Hair | Beauty | Makeup | Nails | Tattoo',
   phone: '7207553303',
-  phoneHref: 'tel:7207553303',
+  phoneHref: 'tel:+917207553303',
   whatsappHref: 'https://wa.me/917207553303?text=Hello%20Decorous%20by%20Poorna%2C%20I%20would%20like%20to%20book%20an%20appointment.',
   email: 'info@decorousbypoorna.com',
   emailHref: 'mailto:info@decorousbypoorna.com',

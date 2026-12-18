@@ -1,7 +1,9 @@
 import { CONTACT_INFO, NAV_LINKS, SERVICES } from '../data/salonData';
 import { InstagramIcon, FacebookIcon } from './SocialIcons';
+import { useCallHandler } from './CallToastProvider';
 
 export default function Footer() {
+  const handleCallClick = useCallHandler();
   return (
     <footer className="bg-[#0E0E0E] border-t border-[#2E2E2E] pt-16 pb-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -79,7 +81,7 @@ export default function Footer() {
                 <span className="block text-xs uppercase tracking-wider text-[#6B6B6B]">
                   Phone
                 </span>
-                <a href={CONTACT_INFO.phoneHref} className="text-white hover:underline">
+                <a href={CONTACT_INFO.phoneHref} onClick={handleCallClick} className="text-white hover:underline">
                   {CONTACT_INFO.phone}
                 </a>
               </li>
