@@ -1,6 +1,21 @@
 import { useState, useEffect } from 'react';
-import { CheckCircle2, Calendar, Clock, AlertCircle } from 'lucide-react';
+import { CheckCircle2, Calendar, Clock, AlertCircle, MessageCircle } from 'lucide-react';
 import { SERVICES, TIME_SLOTS, CONTACT_INFO } from '../data/salonData';
+
+function buildWhatsAppBookingUrl(data) {
+  const lines = [
+    'Hello Decorous by Poorna, I would like to book an appointment:',
+    '',
+    `• Name: ${data.fullName.trim()}`,
+    `• Phone: ${data.phone.trim()}`,
+    ...(data.email.trim() ? [`• Email: ${data.email.trim()}`] : []),
+    `• Service: ${data.service}`,
+    `• Preferred Date: ${data.date}`,
+    `• Preferred Time: ${data.time}`,
+    ...(data.requests.trim() ? [`• Special Requests: ${data.requests.trim()}`] : []),
+  ];
+  return `https://wa.me/91${CONTACT_INFO.phone}?text=${encodeURIComponent(lines.join('\n'))}`;
+}
 
 export default function BookingForm({ selectedService }) {
   const today = new Date().toISOString().split('T')[0];
@@ -67,6 +82,8 @@ export default function BookingForm({ selectedService }) {
     }
   };
 
+  const whatsappBookingUrl = buildWhatsAppBookingUrl(formData);
+
   const handleSubmit = (e) => {
     e.preventDefault();
     const validationErrors = validate();
@@ -76,6 +93,7 @@ export default function BookingForm({ selectedService }) {
     }
     setErrors({});
     setSubmitted(true);
+    window.open(whatsappBookingUrl, '_blank', 'noopener,noreferrer');
   };
 
   const handleReset = () => {
@@ -126,16 +144,25 @@ export default function BookingForm({ selectedService }) {
               </p>
 
               <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a
+                  href={whatsappBookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-white text-[#0E0E0E] text-sm font-semibold hover:bg-[#E5E5E5] transition-colors"
+                >
+                  <MessageCircle className="w-4 h-4" />
+                  <span>Send on WhatsApp</span>
+                </a>
                 <button
                   type="button"
                   onClick={handleReset}
-                  className="px-7 py-3 rounded-full bg-white text-[#0E0E0E] text-sm font-semibold hover:bg-[#E5E5E5] transition-colors"
+                  className="px-7 py-3 rounded-full border border-[#2E2E2E] bg-[#222222] text-white text-sm font-medium hover:border-white/40 transition-colors cursor-pointer"
                 >
                   Book Another Appointment
                 </button>
                 <a
                   href={CONTACT_INFO.phoneHref}
-                  className="px-7 py-3 rounded-full border border-[#2E2E2E] bg-[#222222] text-white text-sm font-medium hover:border-white/40 transition-colors"
+                  className="px-7 py-3 rounded-full border border-[#2E2E2E] bg-[#141414] text-white text-sm font-medium hover:border-white/40 transition-colors"
                 >
                   Call {CONTACT_INFO.phone}
                 </a>
