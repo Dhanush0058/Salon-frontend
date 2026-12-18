@@ -108,18 +108,13 @@ export default function Testimonials() {
                       &ldquo;{review.quote}&rdquo;
                     </p>
 
-                    <div className="mt-8 pt-6 border-t border-[#2E2E2E] flex items-center justify-between">
-                      <div>
-                        <p className="text-base font-semibold text-white">
-                          {review.name}
-                        </p>
-                        <p className="text-xs uppercase tracking-[0.14em] text-[#8A8A8A] mt-1">
-                          {review.service}
-                        </p>
-                      </div>
-                      <span className="text-xs font-mono text-[#6B6B6B]">
-                        0{index + 1} / 0{total}
-                      </span>
+                    <div className="mt-8 pt-6 border-t border-[#2E2E2E]">
+                      <p className="text-base font-semibold text-white">
+                        {review.name}
+                      </p>
+                      <p className="text-xs uppercase tracking-[0.14em] text-[#8A8A8A] mt-1">
+                        {review.service}
+                      </p>
                     </div>
                   </article>
                 );
