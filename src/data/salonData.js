@@ -10,9 +10,9 @@ export const CONTACT_INFO = {
   hours: '10:00 AM – 9:00 PM, All Days',
   facebookUrl: 'https://www.facebook.com/share/1K1uw59oQk/',
   instagramUrl: 'https://www.instagram.com/decorous_by_poorna_familysalon?avpt=aDMwM2lkeXM0NHly',
-  mapsUrl: 'https://maps.app.goo.gl/SgjrVKFV4EYpjgP2A?g_st=aw',
+  mapsUrl: 'https://www.google.com/maps/search/Ecorous%20Family%20Salooon/@17.49214904,78.40913899,17z?hl=en',
   mapsEmbedUrl:
-    'https://maps.google.com/maps?q=Vivekananda+Nagar+Colony,+Kukatpally,+Hyderabad&t=&z=15&ie=UTF8&iwloc=&output=embed',
+    'https://maps.google.com/maps?q=17.49214904,78.40913899&z=17&output=embed',
 };
 
 export const NAV_LINKS = [
