@@ -17,7 +17,7 @@ export default function Testimonials() {
 
   useEffect(() => {
     if (isPaused) return undefined;
-    const timer = setInterval(goNext, 4500);
+    const timer = setInterval(goNext, 5500);
     return () => clearInterval(timer);
   }, [isPaused, goNext]);
 
@@ -58,10 +58,24 @@ export default function Testimonials() {
           className="max-w-3xl mx-auto"
           onMouseEnter={() => setIsPaused(true)}
           onMouseLeave={() => setIsPaused(false)}
+          onTouchStart={() => setIsPaused(true)}
+          onTouchEnd={() => setIsPaused(false)}
           onFocus={() => setIsPaused(true)}
           onBlur={() => setIsPaused(false)}
         >
-          <div className="overflow-hidden rounded-3xl border border-[#2E2E2E] bg-[#1C1C1C] shadow-2xl shadow-black/40">
+          <div className="overflow-hidden rounded-3xl border border-[#2E2E2E] bg-[#1C1C1C] shadow-2xl shadow-black/40 relative">
+            {/* Subtle reading progress indicator */}
+            <div className="h-[2px] w-full bg-[#2E2E2E]">
+              <div
+                key={`${activeIndex}-${isPaused ? 'paused' : 'playing'}`}
+                className="h-full bg-white/80 origin-left"
+                style={{
+                  animation: isPaused ? 'none' : 'reviewProgress 5.5s linear forwards',
+                  width: isPaused ? '100%' : undefined,
+                  opacity: isPaused ? 0.35 : 1,
+                }}
+              />
+            </div>
             <div
               className="flex transition-transform duration-700 ease-out"
               style={{ transform: `translateX(-${activeIndex * 100}%)` }}
