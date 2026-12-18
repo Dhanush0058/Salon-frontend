@@ -1,5 +1,6 @@
 import { Phone, Mail, MapPin, Clock, MessageCircle, ExternalLink } from 'lucide-react';
 import { CONTACT_INFO } from '../data/salonData';
+import { InstagramIcon, FacebookIcon } from './SocialIcons';
 
 export default function Contact() {
   return (
@@ -115,19 +116,21 @@ export default function Contact() {
                     href={CONTACT_INFO.instagramUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-2 rounded-full border border-[#2E2E2E] bg-[#141414] text-xs font-medium text-white hover:border-white/50 transition-colors"
+                    className="w-10 h-10 rounded-full border border-[#2E2E2E] bg-[#141414] flex items-center justify-center text-white hover:bg-white hover:text-[#0E0E0E] hover:border-white transition-all duration-200"
                     aria-label="Instagram"
+                    title="Follow us on Instagram"
                   >
-                    Instagram
+                    <InstagramIcon className="w-4 h-4" />
                   </a>
                   <a
                     href={CONTACT_INFO.facebookUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-2 rounded-full border border-[#2E2E2E] bg-[#141414] text-xs font-medium text-white hover:border-white/50 transition-colors"
+                    className="w-10 h-10 rounded-full border border-[#2E2E2E] bg-[#141414] flex items-center justify-center text-white hover:bg-white hover:text-[#0E0E0E] hover:border-white transition-all duration-200"
                     aria-label="Facebook"
+                    title="Follow us on Facebook"
                   >
-                    Facebook
+                    <FacebookIcon className="w-4 h-4" />
                   </a>
                 </div>
               </div>

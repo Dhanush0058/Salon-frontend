@@ -1,4 +1,5 @@
 import { CONTACT_INFO, NAV_LINKS, SERVICES } from '../data/salonData';
+import { InstagramIcon, FacebookIcon } from './SocialIcons';
 
 export default function Footer() {
   return (
@@ -108,22 +109,26 @@ export default function Footer() {
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8A8A8A]">
           <p>© 2026 Decorous by Poorna. All rights reserved.</p>
-          <div className="flex items-center gap-6">
+          <div className="flex items-center gap-4">
             <a
               href={CONTACT_INFO.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-white transition-colors"
+              className="w-9 h-9 rounded-full border border-[#2E2E2E] bg-[#141414] flex items-center justify-center text-[#B3B3B3] hover:text-[#0E0E0E] hover:bg-white hover:border-white transition-all duration-200"
+              aria-label="Instagram"
+              title="Instagram"
             >
-              Instagram
+              <InstagramIcon className="w-4 h-4" />
             </a>
             <a
               href={CONTACT_INFO.facebookUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-white transition-colors"
+              className="w-9 h-9 rounded-full border border-[#2E2E2E] bg-[#141414] flex items-center justify-center text-[#B3B3B3] hover:text-[#0E0E0E] hover:bg-white hover:border-white transition-all duration-200"
+              aria-label="Facebook"
+              title="Facebook"
             >
-              Facebook
+              <FacebookIcon className="w-4 h-4" />
             </a>
             <a
               href={CONTACT_INFO.mapsUrl}
