@@ -11,8 +11,8 @@ const ABOUT_SLIDES = [
   },
   {
     image: '/images/branch-2.jpg',
-    alt: 'Decorous by Poorna Unisex Family Salon — Branch 2 storefront',
-    eyebrow: 'Branch 2 • Decorous by Poorna',
+    alt: 'Decorous by Poorna Unisex Family Salon — Maturusri Nagar branch storefront',
+    eyebrow: 'Maturusri Nagar Branch • Decorous by Poorna',
     title: 'Unisex Family Salon',
   },
 ];
@@ -152,6 +152,13 @@ export default function About() {
                 Our studio combines international salon formulations, hospital-grade hygiene, and
                 personalized consultations—ensuring every man, woman, and child leaves feeling
                 confident and refreshed.
+              </p>
+              <p>
+                Expanding our commitment to accessible luxury, our{' '}
+                <span className="text-white font-medium">Maturusri Nagar branch</span> brings the
+                same signature craftsmanship, modern interiors, expert stylists, and full suite of
+                hair, beauty, bridal, nail, and grooming services closer to families in and around
+                Maturusri Nagar and Miyapur.
               </p>
             </div>
 

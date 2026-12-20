@@ -31,6 +31,20 @@ export default function Hero() {
           />
         </div>
 
+        {/* Branches below logo */}
+        <div className="mt-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 px-5 py-2 rounded-full border border-[#2E2E2E] bg-[#141414]/80 backdrop-blur-sm">
+          <span className="text-xs uppercase tracking-[0.18em] text-[#8A8A8A]">
+            Our Branches:
+          </span>
+          <span className="text-xs sm:text-sm font-semibold tracking-[0.12em] uppercase text-white">
+            Kukatpally
+          </span>
+          <span className="text-[#525252]" aria-hidden="true">•</span>
+          <span className="text-xs sm:text-sm font-semibold tracking-[0.12em] uppercase text-white">
+            Maturusri Nagar
+          </span>
+        </div>
+
         {/* CTA Buttons */}
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
