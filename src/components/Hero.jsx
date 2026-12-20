@@ -34,7 +34,7 @@ export default function Hero() {
           <img
             src="/logo.png"
             alt="Decorous by Poorna — Unisex Family Salon"
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover scale-[1.03]"
           />
         </div>
 
