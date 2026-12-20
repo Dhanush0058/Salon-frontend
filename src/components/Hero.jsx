@@ -28,14 +28,15 @@ export default function Hero() {
           </span>
         </div>
 
-        <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.1] sm:leading-[1.08] max-w-4xl mx-auto">
-          Luxury Grooming &amp; Beauty for the Entire Family
-        </h1>
+        <h1 className="sr-only">Decorous by Poorna — Unisex Family Salon</h1>
 
-        <p className="mt-6 text-base sm:text-lg text-[#B3B3B3] max-w-2xl mx-auto leading-relaxed">
-          Precision hair artistry, bridal makeovers, clinical skincare, bespoke nail design, and
-          fine-line tattoos—crafted under one roof in Vivekananda Nagar Colony.
-        </p>
+        <div className="mx-auto w-44 h-44 sm:w-56 sm:h-56 md:w-64 md:h-64 rounded-full overflow-hidden border border-[#2E2E2E] bg-[#141414] shadow-2xl shadow-black/60">
+          <img
+            src="/logo.png"
+            alt="Decorous by Poorna — Unisex Family Salon"
+            className="w-full h-full object-cover"
+          />
+        </div>
 
         {/* CTA Buttons */}
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
