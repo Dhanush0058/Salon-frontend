@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronLeft, ChevronRight, MapPin } from 'lucide-react';
 import { ABOUT_STATS } from '../data/salonData';
 
 const ABOUT_SLIDES = [
@@ -140,26 +140,54 @@ export default function About() {
               Where Timeless Craft Meets Modern Luxury
             </h2>
 
-            <div className="mt-6 space-y-4 text-[#B3B3B3] text-base sm:text-lg leading-relaxed">
-              <p>
-                Founded with a vision to bring editorial-grade grooming and beauty to Kukatpally,
-                <span className="text-white font-medium"> Decorous by Poorna </span>
-                is a sanctuary designed for the entire family. From precision haircuts and restorative
-                hair rituals to luminous bridal makeovers, clinical facials, bespoke nail art, and
-                fine-line tattoos, every service is delivered with unhurried attention.
-              </p>
-              <p>
-                Our studio combines international salon formulations, hospital-grade hygiene, and
-                personalized consultations—ensuring every man, woman, and child leaves feeling
-                confident and refreshed.
-              </p>
-              <p>
-                Expanding our commitment to accessible luxury, our{' '}
-                <span className="text-white font-medium">Maturusri Nagar branch</span> brings the
-                same signature craftsmanship, modern interiors, expert stylists, and full suite of
-                hair, beauty, bridal, nail, and grooming services closer to families in and around
-                Maturusri Nagar and Miyapur.
-              </p>
+            <p className="mt-5 text-[#B3B3B3] text-base sm:text-lg leading-relaxed">
+              <span className="text-white font-medium">Decorous by Poorna</span> brings
+              editorial-grade hair, beauty, bridal, nails, and tattoo artistry to the entire
+              family—combining international formulations, hospital-grade hygiene, and personalized
+              consultations.
+            </p>
+
+            {/* Highlighted Branches */}
+            <div className="mt-7 grid sm:grid-cols-2 gap-4">
+              <button
+                type="button"
+                onClick={() => setActiveIndex(0)}
+                className={`text-left p-5 rounded-2xl border transition-all duration-200 cursor-pointer ${
+                  activeIndex === 0
+                    ? 'bg-[#1C1C1C] border-white/60'
+                    : 'bg-[#1C1C1C]/70 border-[#2E2E2E] hover:border-white/30'
+                }`}
+              >
+                <div className="flex items-center gap-2 text-xs uppercase tracking-[0.16em] text-[#B3B3B3]">
+                  <MapPin className="w-3.5 h-3.5 text-white" />
+                  <span>Branch 01</span>
+                </div>
+                <h3 className="mt-2 text-base font-semibold text-white">Kukatpally</h3>
+                <p className="mt-1 text-xs sm:text-sm text-[#B3B3B3] leading-relaxed">
+                  Our flagship studio in Vivekananda Nagar Colony—crafted for all-day family
+                  grooming &amp; makeovers.
+                </p>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setActiveIndex(1)}
+                className={`text-left p-5 rounded-2xl border transition-all duration-200 cursor-pointer ${
+                  activeIndex === 1
+                    ? 'bg-[#1C1C1C] border-white/60'
+                    : 'bg-[#1C1C1C]/70 border-[#2E2E2E] hover:border-white/30'
+                }`}
+              >
+                <div className="flex items-center gap-2 text-xs uppercase tracking-[0.16em] text-[#B3B3B3]">
+                  <MapPin className="w-3.5 h-3.5 text-white" />
+                  <span>Branch 02</span>
+                </div>
+                <h3 className="mt-2 text-base font-semibold text-white">Maturusri Nagar</h3>
+                <p className="mt-1 text-xs sm:text-sm text-[#B3B3B3] leading-relaxed">
+                  Bringing our signature stylists, modern interiors, and full salon suite closer to
+                  Maturusri Nagar &amp; Miyapur.
+                </p>
+              </button>
             </div>
 
             {/* 4-Stat Grid */}
