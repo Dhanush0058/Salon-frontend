@@ -1,6 +1,6 @@
 export const CONTACT_INFO = {
   brandName: 'Decorous by Poorna',
-  tagline: 'Unisex Family Salon • Hair | Beauty | Makeup | Nails | Tattoo',
+  tagline: 'Unisex Family Salon • Hair | Beauty | Makeup | Pedicure & Manicure',
   phone: '7207553303',
   phoneHref: 'tel:+917207553303',
   whatsappHref: 'https://wa.me/917207553303?text=Hello%20Decorous%20by%20Poorna%2C%20I%20would%20like%20to%20book%20an%20appointment.',
@@ -73,20 +73,20 @@ export const SERVICES = [
     category: 'Makeup',
   },
   {
-    id: 'nails-nail-art',
-    title: 'Nails & Nail Art',
+    id: 'womens-haircut-styling',
+    title: "Women's Haircut & Styling",
     description:
-      'Luxury gel extensions, French manicures, spa pedicures, and bespoke minimalist or statement nail art.',
-    image: '/images/service-nails.jpg',
-    category: 'Nails',
+      'Signature layers, feathered cuts, blowouts, and personalized women’s hair styling tailored to your look.',
+    image: '/images/service-haircut.jpg',
+    category: 'Hair',
   },
   {
-    id: 'tattoos',
-    title: 'Tattoos',
+    id: 'pedicure-manicure',
+    title: 'Pedicure & Manicure',
     description:
-      'Custom fine-line, minimalist, and detailed ink artistry executed in a strictly sterile studio.',
-    image: '/images/service-tattoo.jpg',
-    category: 'Tattoo',
+      'Relaxing spa pedicure and classic manicure rituals for clean, nourished, and polished hands and feet.',
+    image: '/images/og-salon-3.jpg',
+    category: 'Spa & Care',
   },
   {
     id: 'kids-haircuts',
@@ -101,7 +101,7 @@ export const SERVICES = [
 export const WHY_CHOOSE_ITEMS = [
   {
     title: 'Expert Stylists',
-    description: 'Certified hair, beauty, makeup, nail, and tattoo specialists with years of mastery.',
+    description: 'Certified hair, beauty, bridal makeup, and skincare specialists with years of mastery.',
     icon: 'Scissors',
   },
   {
@@ -148,8 +148,8 @@ export const GALLERY_ITEMS = [
   },
   {
     id: 'g3',
-    title: 'Pedicure & Nail Lounge',
-    category: 'Nails & Spa',
+    title: 'Pedicure & Manicure Lounge',
+    category: 'Spa & Care',
     image: '/images/og-salon-3.jpg',
     span: '',
   },
@@ -162,7 +162,7 @@ export const GALLERY_ITEMS = [
   },
   {
     id: 'g5',
-    title: 'Private Treatment & Tattoo Suite',
+    title: 'Private Treatment Suite',
     category: 'Studio Suite',
     image: '/images/og-salon-5.jpg',
     span: '',

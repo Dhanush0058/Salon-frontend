@@ -28,8 +28,8 @@ export default function Footer() {
               </div>
             </a>
             <p className="text-sm text-[#B3B3B3] leading-relaxed max-w-sm">
-              {CONTACT_INFO.tagline}. Luxury grooming, beauty, bridal artistry, nails, and
-              fine-line tattoos in Kukatpally, Hyderabad.
+              {CONTACT_INFO.tagline}. Luxury grooming, beauty, bridal artistry, and skincare in
+              Kukatpally &amp; Maturusri Nagar, Hyderabad.
             </p>
           </div>
 

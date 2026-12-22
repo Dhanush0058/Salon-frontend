@@ -15,8 +15,8 @@ export default function Services({ onSelectService }) {
             </h2>
           </div>
           <p className="text-[#B3B3B3] max-w-md text-sm sm:text-base leading-relaxed">
-            Hair, beauty, makeup, nails, and tattoo artistry—curated for men, women, and children
-            with uncompromising hygiene and skill.
+            Hair, beauty, bridal makeup, skincare, and pedicure &amp; manicure—curated for men,
+            women, and children with uncompromising hygiene and skill.
           </p>
         </div>
 

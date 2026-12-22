@@ -142,7 +142,7 @@ export default function About() {
 
             <p className="mt-5 text-[#B3B3B3] text-base sm:text-lg leading-relaxed">
               <span className="text-white font-medium">Decorous by Poorna</span> brings
-              editorial-grade hair, beauty, bridal, nails, and tattoo artistry to the entire
+              editorial-grade hair, beauty, bridal makeup, skincare, and grooming to the entire
               family—combining international formulations, hospital-grade hygiene, and personalized
               consultations.
             </p>

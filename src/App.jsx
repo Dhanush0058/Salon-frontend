@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { CallToastProvider } from './components/CallToastProvider';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import Founders from './components/Founders';
 import About from './components/About';
 import Services from './components/Services';
 import WhyChoose from './components/WhyChoose';
@@ -20,6 +21,7 @@ export default function App() {
         <Navbar />
         <main>
           <Hero />
+          <Founders />
           <About />
           <Services onSelectService={setSelectedService} />
           <WhyChoose />

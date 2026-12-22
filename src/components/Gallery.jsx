@@ -18,8 +18,8 @@ export default function Gallery() {
             </h2>
           </div>
           <p className="text-[#B3B3B3] max-w-md text-sm sm:text-base leading-relaxed">
-            A glimpse into our Kukatpally salon interior, hair styling, bridal makeovers, men&apos;s
-            grooming, skincare, nail artistry, and tattoo studio.
+            A glimpse into our Kukatpally and Maturusri Nagar salon interiors, hair wash &amp; spa
+            stations, and pedicure &amp; manicure lounge.
           </p>
         </div>
 
