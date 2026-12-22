@@ -4,8 +4,8 @@ import { ABOUT_STATS } from '../data/salonData';
 
 const ABOUT_SLIDES = [
   {
-    image: '/images/about-salon.jpg',
-    alt: 'Master stylist consulting with a client at Decorous by Poorna',
+    image: '/images/og-salon-1.jpg',
+    alt: 'Decorous by Poorna Kukatpally main styling floor with illuminated mirrors',
     eyebrow: 'Vivekananda Nagar Colony, Kukatpally',
     title: 'Crafted for Every Generation',
   },
