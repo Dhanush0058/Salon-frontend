@@ -83,7 +83,7 @@ export default function Testimonials() {
             Client Stories
           </span>
           <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
-            Trusted by Kukatpally Families
+            Trusted by Customers
           </h2>
         </div>
 
