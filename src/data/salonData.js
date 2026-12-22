@@ -80,22 +80,6 @@ export const SERVICES = [
     category: 'Grooming',
   },
   {
-    id: 'facials-skincare',
-    title: 'Facials & Skin Care',
-    description:
-      'Rejuvenating clinical facials, hydra-glow therapies, de-tan rituals, and customized skin treatments.',
-    image: '/images/service-facial.jpg',
-    category: 'Skin',
-  },
-  {
-    id: 'bridal-party-makeovers',
-    title: 'Bridal & Party Makeovers',
-    description:
-      'HD and airbrush bridal artistry, saree draping, hair updos, and luminous occasion makeovers.',
-    image: '/images/service-bridal.jpg',
-    category: 'Makeup',
-  },
-  {
     id: 'womens-haircut-styling',
     title: "Women's Haircut & Styling",
     description:
@@ -104,12 +88,36 @@ export const SERVICES = [
     category: 'Hair',
   },
   {
-    id: 'pedicure-manicure',
-    title: 'Pedicure & Manicure',
+    id: 'waiting-lounge-reception',
+    title: 'Waiting Lounge & Reception',
     description:
-      'Relaxing spa pedicure and classic manicure rituals for clean, nourished, and polished hands and feet.',
+      'A calm, welcoming lounge and consultation reception designed for families to relax before their session.',
+    image: '/images/og-salon-2.jpg',
+    category: 'Lounge',
+  },
+  {
+    id: 'pedicure-manicure-zone',
+    title: 'Pedicure & Manicure Zone',
+    description:
+      'Dedicated spa pedicure and classic manicure station for clean, soothing, and polished hand and foot care.',
     image: '/images/og-salon-3.jpg',
     category: 'Spa & Care',
+  },
+  {
+    id: 'hair-wash-spa-area',
+    title: 'Hair Wash & Spa Area',
+    description:
+      'Ergonomic reclined hair wash stations paired with nourishing scalp massages and restorative hair spa rituals.',
+    image: '/images/og-salon-4.jpg',
+    category: 'Hair Spa',
+  },
+  {
+    id: 'private-styling-makeup-room',
+    title: 'Private Styling & Makeup Room',
+    description:
+      'An exclusive, serene suite for bridal makeovers, party styling, facials, and one-on-one beauty sessions.',
+    image: '/images/og-salon-5.jpg',
+    category: 'Bridal & Skin',
   },
   {
     id: 'kids-haircuts',
@@ -164,28 +172,28 @@ export const GALLERY_ITEMS = [
   },
   {
     id: 'g2',
-    title: 'Hair Wash & Spa Zone',
+    title: 'Hair Wash & Spa Area',
     category: 'Hair Care',
     image: '/images/og-salon-4.jpg',
     span: '',
   },
   {
     id: 'g3',
-    title: 'Pedicure & Manicure Lounge',
+    title: 'Pedicure & Manicure Zone',
     category: 'Spa & Care',
     image: '/images/og-salon-3.jpg',
     span: '',
   },
   {
     id: 'g4',
-    title: 'Relaxation & Pedicure Corner',
+    title: 'Waiting Lounge & Reception',
     category: 'Lounge',
     image: '/images/og-salon-2.jpg',
     span: '',
   },
   {
     id: 'g5',
-    title: 'Private Treatment Suite',
+    title: 'Private Styling & Makeup Room',
     category: 'Studio Suite',
     image: '/images/og-salon-5.jpg',
     span: '',
