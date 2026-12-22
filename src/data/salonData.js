@@ -25,7 +25,7 @@ export const NAV_LINKS = [
 ];
 
 export const ABOUT_STATS = [
-  { value: '10+', label: 'Years Experience' },
+  { value: '2', label: 'Salon Branches' },
   { value: 'Expert', label: 'Team' },
   { value: 'Customer', label: 'First' },
   { value: 'Premium', label: 'Quality' },
