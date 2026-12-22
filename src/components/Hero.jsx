@@ -1,6 +1,7 @@
 import { Calendar, Phone, MessageCircle } from 'lucide-react';
 import { CONTACT_INFO } from '../data/salonData';
 import { useCallHandler } from './CallToastProvider';
+import { InstagramIcon, FacebookIcon } from './SocialIcons';
 
 export default function Hero() {
   const handleCallClick = useCallHandler();
@@ -78,6 +79,30 @@ export default function Hero() {
           >
             <MessageCircle className="w-4 h-4" />
             <span>WhatsApp</span>
+          </a>
+        </div>
+
+        {/* Social Links */}
+        <div className="mt-6 flex items-center justify-center gap-3">
+          <a
+            href={CONTACT_INFO.instagramUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-11 h-11 rounded-full border border-[#2E2E2E] bg-[#141414]/85 backdrop-blur-sm flex items-center justify-center text-white hover:bg-white hover:text-[#0E0E0E] hover:border-white transition-all duration-200"
+            aria-label="Instagram"
+            title="Follow us on Instagram"
+          >
+            <InstagramIcon className="w-4 h-4" />
+          </a>
+          <a
+            href={CONTACT_INFO.facebookUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-11 h-11 rounded-full border border-[#2E2E2E] bg-[#141414]/85 backdrop-blur-sm flex items-center justify-center text-white hover:bg-white hover:text-[#0E0E0E] hover:border-white transition-all duration-200"
+            aria-label="Facebook"
+            title="Follow us on Facebook"
+          >
+            <FacebookIcon className="w-4 h-4" />
           </a>
         </div>
 
