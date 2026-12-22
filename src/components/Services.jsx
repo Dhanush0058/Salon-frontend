@@ -30,10 +30,10 @@ export default function Services({ onSelectService }) {
                 <img
                   src={service.image}
                   alt={service.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  className={`w-full h-full object-cover ${service.imagePosition || 'object-center'} transition-transform duration-500 group-hover:scale-105`}
                   loading="lazy"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#1C1C1C] via-transparent to-transparent opacity-80" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#1C1C1C]/75 via-transparent to-transparent opacity-60" />
                 <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] uppercase tracking-[0.14em] font-medium bg-[#0E0E0E]/80 text-white border border-[#2E2E2E]">
                   {service.category}
                 </span>

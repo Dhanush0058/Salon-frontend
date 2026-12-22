@@ -84,7 +84,7 @@ export const SERVICES = [
     title: "Women's Haircut & Styling",
     description:
       'Signature layers, feathered cuts, blowouts, and personalized women’s hair styling tailored to your look.',
-    image: '/images/service-haircut.jpg',
+    image: '/images/service-womens-haircut.jpg',
     category: 'Hair',
   },
   {
@@ -93,6 +93,7 @@ export const SERVICES = [
     description:
       'A calm, welcoming lounge and consultation reception designed for families to relax before their session.',
     image: '/images/og-salon-2.jpg',
+    imagePosition: 'object-[50%_62%]',
     category: 'Lounge',
   },
   {
@@ -101,6 +102,7 @@ export const SERVICES = [
     description:
       'Dedicated spa pedicure and classic manicure station for clean, soothing, and polished hand and foot care.',
     image: '/images/og-salon-3.jpg',
+    imagePosition: 'object-[50%_62%]',
     category: 'Spa & Care',
   },
   {
@@ -109,6 +111,7 @@ export const SERVICES = [
     description:
       'Ergonomic reclined hair wash stations paired with nourishing scalp massages and restorative hair spa rituals.',
     image: '/images/og-salon-4.jpg',
+    imagePosition: 'object-[50%_62%]',
     category: 'Hair Spa',
   },
   {
@@ -117,6 +120,7 @@ export const SERVICES = [
     description:
       'An exclusive, serene suite for bridal makeovers, party styling, facials, and one-on-one beauty sessions.',
     image: '/images/og-salon-5.jpg',
+    imagePosition: 'object-[50%_62%]',
     category: 'Bridal & Skin',
   },
   {
