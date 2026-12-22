@@ -15,6 +15,29 @@ export const CONTACT_INFO = {
     'https://maps.google.com/maps?q=17.49214904,78.40913899&z=17&output=embed',
 };
 
+export const BRANCH_LOCATIONS = [
+  {
+    id: 'kukatpally',
+    label: 'Branch 1 • Kukatpally',
+    shortName: 'Kukatpally',
+    address: 'Vivekananda Nagar Colony, Kukatpally, Hyderabad, Telangana',
+    mapsUrl:
+      'https://www.google.com/maps/search/Ecorous%20Family%20Salooon/@17.49214904,78.40913899,17z?hl=en',
+    mapsEmbedUrl:
+      'https://maps.google.com/maps?q=17.49214904,78.40913899&z=17&output=embed',
+  },
+  {
+    id: 'maturusri-nagar',
+    label: 'Branch 2 • Maturusri Nagar',
+    shortName: 'Maturusri Nagar',
+    address:
+      'Samrudhi Heights, Plot No. 413, Mathrusree Nagar, Hafeezpet, Miyapur, Hyderabad 500049',
+    mapsUrl: 'https://maps.app.goo.gl/B6eUXkkmdiWwNPNZA?g_st=aw',
+    mapsEmbedUrl:
+      'https://maps.google.com/maps?q=Decorous+by+Poorna+Family+Salon,+Samrudhi+Heights,+Plot+No.+413,+Mathrusree+Nagar,+Miyapur,+Hyderabad+500049&z=17&output=embed',
+  },
+];
+
 export const NAV_LINKS = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
@@ -25,7 +48,7 @@ export const NAV_LINKS = [
 ];
 
 export const ABOUT_STATS = [
-  { value: '2', label: 'Salon Branches' },
+  { value: '10+', label: 'Years Staff Experience' },
   { value: 'Expert', label: 'Team' },
   { value: 'Customer', label: 'First' },
   { value: 'Premium', label: 'Quality' },
