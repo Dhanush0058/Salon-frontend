@@ -9,12 +9,18 @@ export default function Hero() {
       id="home"
       className="relative min-h-[calc(100svh-5rem)] flex items-center justify-center overflow-hidden bg-[#0E0E0E]"
     >
-      {/* Full-bleed background image */}
-      <img
-        src="/images/hero-salon.jpg"
-        alt="Decorous by Poorna luxury unisex salon interior in Kukatpally"
+      {/* Full-bleed background video */}
+      <video
+        autoPlay
+        loop
+        muted
+        playsInline
+        poster="/images/hero-salon.jpg"
+        aria-hidden="true"
         className="absolute inset-0 w-full h-full object-cover object-center opacity-45 scale-[1.01]"
-      />
+      >
+        <source src="/videos/hero-salon.mp4" type="video/mp4" />
+      </video>
 
       {/* High-contrast monochrome dark overlay */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#0E0E0E]/85 via-[#0E0E0E]/65 to-[#0E0E0E]" />
