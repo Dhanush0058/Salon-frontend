@@ -192,32 +192,60 @@ export const GALLERY_ITEMS = [
 
 export const TESTIMONIALS = [
   {
-    name: 'Ananya Reddy',
-    service: 'Bridal & Party Makeovers',
+    name: 'Priya',
+    service: 'Salon & Beauty Services',
     rating: 5,
     quote:
-      'Poorna and her team did my bridal makeover and hair styling. The finish was timeless, natural, and lasted effortlessly through every ceremony.',
+      "Decorous Salon by Poorna is simply outstanding – a perfect blend of professionalism and warmth. Poorna's skill and attention to detail make every service feel luxurious and personalized. The ambiance is relaxing, and the results always exceed expectations. Highly recommended for anyone who wants to look and feel their absolute best!",
   },
   {
-    name: 'Karthik Rao',
-    service: "Beard Grooming & Men's Styling",
+    name: 'Aparna Krishna',
+    service: 'Shampoo & Conditioning, Haircut, Hairstyling',
     rating: 5,
     quote:
-      'Easily the cleanest and most refined salon in Vivekananda Nagar Colony. Sharp fade, relaxing hot-towel beard trim, and zero rush.',
+      "Decorous Salon is my go-to spot, and Poorna is the star! Been visiting for 5 years, and he never fails to deliver top-notch cuts and styles. The ambience's chill, staff's super friendly, and services are spot on. Whether it's a haircut, colour, or just a vibe check, Poorna and team got you covered. Highly recommended!",
   },
   {
-    name: 'Sneha Kulkarni',
-    service: 'Nails & Nail Art',
+    name: 'Amala Cherukuri',
+    service: 'Bridal Services, Shampoo & Conditioning, Waxing',
     rating: 5,
     quote:
-      'Loved my monochrome gel extensions and facial session. The ambience feels like a luxury studio and the hygiene standards are top-notch.',
+      'I had a great experience at this beauty parlour. The staff were polite, skilled, and attentive. The hygiene standards were excellent, and the results exceeded my expectations. Highly recommended! Very relaxing environment and top-quality service. The beautician understood my requirements perfectly. Truly worth the visit.',
   },
   {
-    name: 'Ramesh & Family',
-    service: 'Kids Haircuts & Hair Styling',
+    name: 'Bhanu Varma',
+    service: 'Haircut',
     rating: 5,
     quote:
-      'Our go-to family salon in Kukatpally. From my son’s haircut to my wife’s hair spa, everyone here is warm, patient, and genuinely skilled.',
+      'The best stylists I have met till date. Their friendly approach and the list of services they offer, were making to plan schedule a full day with them. Keep beautifying the world, Poorna Bhai!!!',
+  },
+  {
+    name: 'Navya Kalvala',
+    service: 'Haircut & Styling',
+    rating: 5,
+    quote:
+      'I recently got a haircut and the stylist Poorna listened to what I wanted and offered their professional advice to enhance the final look. I felt confident and refreshed with the haircut that perfectly suits my style. I highly recommend for anyone looking for fantastic haircut experience.',
+  },
+  {
+    name: 'Verified Google Review',
+    service: 'Salon & Hospitality',
+    rating: 5,
+    quote:
+      'Absolute gem! The ambiance is elegant and relaxing, making every visit a treat. Poorna and team are highly skilled, ensuring flawless service with great attention to detail. Their professionalism and warm hospitality make you feel truly pampered.',
+  },
+  {
+    name: 'Laxmi Sravya Allu',
+    service: 'Bridal Services, Make-up Services',
+    rating: 5,
+    quote:
+      'Hi Deepika. Thank you for your beautiful makeover for me and my daughter for her half saree ceremony. Your patience, perfection in the work gave us a wonderful result and very classy look in the event. Thank u so much for your work by you and your team.',
+  },
+  {
+    name: 'Joel Prudhvi',
+    service: 'Shampoo & Conditioning, Shaving, Haircut, Hairstyling',
+    rating: 5,
+    quote:
+      "I've visited Decorous Salon by Poorna multiple times, and every experience has been absolutely fantastic! The service, professionalism, and customer care are consistently top-notch. A special appreciation to Poorna Garu, who always goes above and beyond—treating every customer like family and making sure they leave completely satisfied.",
   },
 ];
 
