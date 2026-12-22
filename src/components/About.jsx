@@ -5,12 +5,14 @@ import { ABOUT_STATS } from '../data/salonData';
 const ABOUT_SLIDES = [
   {
     image: '/images/og-salon-1.jpg',
+    imagePosition: 'object-top',
     alt: 'Decorous by Poorna Kukatpally main styling floor with illuminated mirrors',
     eyebrow: 'Vivekananda Nagar Colony, Kukatpally',
     title: 'Crafted for Every Generation',
   },
   {
     image: '/images/branch-2.jpg',
+    imagePosition: 'object-center',
     alt: 'Decorous by Poorna Unisex Family Salon — Maturusri Nagar branch storefront',
     eyebrow: 'Maturusri Nagar Branch • Decorous by Poorna',
     title: 'Unisex Family Salon',
@@ -74,7 +76,7 @@ export default function About() {
                     <img
                       src={slide.image}
                       alt={slide.alt}
-                      className="w-full h-full object-cover"
+                      className={`w-full h-full object-cover ${slide.imagePosition || 'object-center'}`}
                       loading="lazy"
                     />
                     <div className="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-[#0E0E0E]/95 via-[#0E0E0E]/55 to-transparent">
