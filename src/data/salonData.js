@@ -56,11 +56,19 @@ export const ABOUT_STATS = [
 
 export const SERVICES = [
   {
-    id: 'haircuts-styling',
-    title: 'Haircuts & Hair Styling',
+    id: 'mens-haircuts-styling',
+    title: "Men's Haircuts & Styling",
     description:
-      'Precision cuts, bespoke layering, blowouts, and signature styling tailored to your face shape and lifestyle.',
+      'Precision fades, classic executive cuts, and bespoke styling tailored to your face shape and lifestyle.',
     image: '/images/service-haircut.jpg',
+    category: 'Hair',
+  },
+  {
+    id: 'womens-haircut-styling',
+    title: "Women's Haircut & Styling",
+    description:
+      'Signature layers, feathered cuts, blowouts, and personalized women’s hair styling tailored to your look.',
+    image: '/images/service-womens-haircut.jpg',
     category: 'Hair',
   },
   {
@@ -78,14 +86,6 @@ export const SERVICES = [
       'Sharp fades, executive cuts, hot-towel shaves, and sculpted beard detailing with soothing finishes.',
     image: '/images/service-beard.jpg',
     category: 'Grooming',
-  },
-  {
-    id: 'womens-haircut-styling',
-    title: "Women's Haircut & Styling",
-    description:
-      'Signature layers, feathered cuts, blowouts, and personalized women’s hair styling tailored to your look.',
-    image: '/images/service-womens-haircut.jpg',
-    category: 'Hair',
   },
   {
     id: 'waiting-lounge-reception',
