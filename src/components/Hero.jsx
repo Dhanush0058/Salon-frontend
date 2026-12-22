@@ -29,7 +29,7 @@ export default function Hero() {
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-28 lg:py-32 text-center">
         <h1 className="sr-only">Decorous by Poorna — Unisex Family Salon</h1>
 
-        <div className="mx-auto w-44 h-44 sm:w-56 sm:h-56 md:w-64 md:h-64 rounded-full overflow-hidden border border-[#2E2E2E] bg-[#141414] shadow-2xl shadow-black/60">
+        <div className="mx-auto w-44 h-44 sm:w-56 sm:h-56 md:w-64 md:h-64 rounded-full overflow-hidden border border-[#2E2E2E]/70 bg-[#141414]/50 opacity-70 hover:opacity-95 transition-opacity duration-300 shadow-2xl shadow-black/60">
           <img
             src="/logo.png"
             alt="Decorous by Poorna — Unisex Family Salon"
